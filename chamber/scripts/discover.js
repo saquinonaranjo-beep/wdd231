@@ -1,14 +1,28 @@
-// src/scripts/discover.js
 import { places } from '../data/places.mjs';
 
 document.addEventListener("DOMContentLoaded", () => {
 
+    // Mobile navigation
+    const menuButton = document.getElementById("menu-button");
+    const navigation = document.querySelector(".navigation");
+
+    menuButton.setAttribute("aria-label", "Toggle navigation");
+    menuButton.setAttribute("aria-expanded", "false");
+
+    menuButton.addEventListener("click", () => {
+        const isOpen = navigation.classList.toggle("open");
+
+        menuButton.setAttribute("aria-expanded", isOpen);
+        menuButton.textContent = isOpen ? "✕" : "☰";
+    });
+
+    // Generate attraction cards
     const container = document.getElementById('places-container');
-    
+
     places.forEach((place, index) => {
         const card = document.createElement('div');
         card.className = `place-card card-${index + 1}`;
-        
+
         card.innerHTML = `
             <h2>${place.name}</h2>
             <figure>
@@ -18,17 +32,18 @@ document.addEventListener("DOMContentLoaded", () => {
             <p>${place.description}</p>
             <button class="learn-more-btn" data-link="${place.link}">Learn More</button>
         `;
+
         container.appendChild(card);
     });
 
-
+    // Learn More buttons
     container.addEventListener('click', (e) => {
         if (e.target.classList.contains('learn-more-btn')) {
-            window.open(e.target.dataset.link, '_blank');
+            window.open(e.target.dataset.link, '_blank', 'noopener,noreferrer');
         }
     });
 
-
+    // Visitor messages using localStorage
     const visitMessageElement = document.getElementById('visit-message');
     const lastVisit = localStorage.getItem('lastChamberVisit');
     const now = Date.now();
@@ -50,6 +65,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     localStorage.setItem('lastChamberVisit', now);
 
+    // Footer information
     document.getElementById('currentyear').textContent = new Date().getFullYear();
     document.getElementById('lastModified').textContent = `Last Modified: ${document.lastModified}`;
 });
