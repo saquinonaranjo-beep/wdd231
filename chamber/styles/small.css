@@ -401,6 +401,19 @@ dialog::backdrop {
 
 /* Discover Page */
 
+.discover-hero {
+    margin-bottom: 1.5rem;
+}
+
+.discover-hero h1 {
+    color: #003049;
+    margin-bottom: 0.75rem;
+}
+
+.discover-hero p {
+    line-height: 1.6;
+}
+
 .place-card {
     background-color: white;
     padding: 1rem;
