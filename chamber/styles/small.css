@@ -419,6 +419,10 @@ dialog::backdrop {
     border-radius: 8px;
 }
 
+.place-card figure {
+    margin: 0;
+}
+
 .place-card address {
     margin: 1rem 0;
     font-style: italic;
