@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "title": "Singing Fundamentals",
+        "instrument": "Singing",
+        "level": "Beginner",
+        "description": "Learn breathing, posture, and basic vocal techniques.",
+        "image": "images/singing.webp"
+    },
+    {
+        "id": 2,
+        "title": "Vocal Development",
+        "instrument": "Singing",
+        "level": "Intermediate",
+        "description": "Develop vocal control, pitch accuracy, and musical expression.",
+        "image": "images/singing.webp"
+    },
+    {
+        "id": 3,
+        "title": "Vocal Performance",
+        "instrument": "Singing",
+        "level": "Advanced",
+        "description": "Refine vocal techniques, interpretation, and stage presence.",
+        "image": "images/singing.webp"
+    },
+    {
+        "id": 4,
+        "title": "Guitar Fundamentals",
+        "instrument": "Guitar",
+        "level": "Beginner",
+        "description": "Learn basic chords, strumming patterns, and simple songs.",
+        "image": "images/guitar.webp"
+    },
+    {
+        "id": 5,
+        "title": "Guitar Development",
+        "instrument": "Guitar",
+        "level": "Intermediate",
+        "description": "Explore scales, chord progressions, and fingerpicking techniques.",
+        "image": "images/guitar.webp"
+    },
+    {
+        "id": 6,
+        "title": "Guitar Performance",
+        "instrument": "Guitar",
+        "level": "Advanced",
+        "description": "Develop improvisation, soloing, and expressive playing techniques.",
+        "image": "images/guitar.webp"
+    },
+    {
+        "id": 7,
+        "title": "Bass Guitar Fundamentals",
+        "instrument": "Bass Guitar",
+        "level": "Beginner",
+        "description": "Learn basic notes, finger placement, and simple bass lines.",
+        "image": "images/bass.webp"
+    },
+    {
+        "id": 8,
+        "title": "Bass Guitar Development",
+        "instrument": "Bass Guitar",
+        "level": "Intermediate",
+        "description": "Improve rhythm, groove, scales, and musical accompaniment.",
+        "image": "images/bass.webp"
+    },
+    {
+        "id": 9,
+        "title": "Bass Guitar Performance",
+        "instrument": "Bass Guitar",
+        "level": "Advanced",
+        "description": "Explore advanced grooves, improvisation, and performance techniques.",
+        "image": "images/bass.webp"
+    },
+    {
+        "id": 10,
+        "title": "Drum Fundamentals",
+        "instrument": "Drums",
+        "level": "Beginner",
+        "description": "Learn basic rhythms, stick control, and drum kit coordination.",
+        "image": "images/drums.webp"
+    },
+    {
+        "id": 11,
+        "title": "Drum Development",
+        "instrument": "Drums",
+        "level": "Intermediate",
+        "description": "Develop timing, rhythmic patterns, and drum fills.",
+        "image": "images/drums.webp"
+    },
+    {
+        "id": 12,
+        "title": "Drum Performance",
+        "instrument": "Drums",
+        "level": "Advanced",
+        "description": "Explore complex rhythms, independence, and expressive performance.",
+        "image": "images/drums.webp"
+    },
+    {
+        "id": 13,
+        "title": "Violin Fundamentals",
+        "instrument": "Violin",
+        "level": "Beginner",
+        "description": "Learn proper posture, bow control, and basic notes.",
+        "image": "images/violin.webp"
+    },
+    {
+        "id": 14,
+        "title": "Violin Development",
+        "instrument": "Violin",
+        "level": "Intermediate",
+        "description": "Improve intonation, scales, bowing techniques, and musical expression.",
+        "image": "images/violin.webp"
+    },
+    {
+        "id": 15,
+        "title": "Violin Performance",
+        "instrument": "Violin",
+        "level": "Advanced",
+        "description": "Refine advanced techniques, interpretation, and performance skills.",
+        "image": "images/violin.webp"
+    }
+]
