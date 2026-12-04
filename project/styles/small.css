@@ -109,6 +109,12 @@ header nav {
 
 .hero {
     background-color: var(--navy);
+    background-image:
+        linear-gradient(rgba(20, 33, 61, 0.75),
+                        rgba(20, 33, 61, 0.75)),
+        url("../images/hero.webp");
+    background-size: cover;
+    background-position: center;
     color: var(--white);
     padding: 4rem 1.5rem;
     text-align: center;
@@ -181,7 +187,7 @@ header nav {
 }
 
 .program-card h3 {
-    margin-top: 0;
+    margin: 0 0 0.5rem;
     font-size: 1.5rem;
 }
 
@@ -227,4 +233,19 @@ footer a {
 
 footer p {
     margin: 0.5rem 0;
+}
+
+/* Program photographs */
+
+.program-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.program-card p {
+    margin: 0 0 1rem;
 }
