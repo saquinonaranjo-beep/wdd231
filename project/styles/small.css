@@ -249,3 +249,22 @@ footer p {
 .program-card p {
     margin: 0 0 1rem;
 }
+
+/* Courses page */
+
+.courses-intro {
+    background-color: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 3rem 1.5rem;
+}
+
+.courses-intro h1 {
+    color: var(--gold);
+    margin: 0 0 1rem;
+}
+
+.courses-intro p {
+    max-width: 700px;
+    margin: auto;
+}
