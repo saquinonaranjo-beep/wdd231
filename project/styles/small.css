@@ -268,3 +268,119 @@ footer p {
     max-width: 700px;
     margin: auto;
 }
+
+/* Contact page */
+
+.contact-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    max-width: 1100px;
+    margin: auto;
+    padding: 3rem 1rem;
+}
+
+.contact-info {
+    padding: 1rem;
+}
+
+.contact-info li {
+    margin-bottom: 0.5rem;
+}
+
+.form-container {
+    background-color: var(--white);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-top: 4px solid var(--gold);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.form-container h2 {
+    margin-top: 0;
+}
+
+form {
+    display: grid;
+    gap: 1.25rem;
+}
+
+form label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-weight: bold;
+    color: var(--navy);
+}
+
+form select {
+    width: 100%;
+    min-height: 44px;
+    padding: 0.75rem;
+    border: 1px solid #767676;
+    border-radius: 5px;
+    background-color: var(--white);
+    color: var(--charcoal);
+    font-family: var(--body-font);
+    font-size: 1rem;
+}
+
+form select:focus-visible {
+    outline: 3px solid var(--navy);
+    outline-offset: 2px;
+}
+
+form .btn {
+    border: none;
+    min-height: 44px;
+    font-size: 1rem;
+}
+
+/* Confirmation page */
+
+.confirmation {
+    max-width: 750px;
+    margin: 2rem auto;
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+.results {
+    background-color: var(--white);
+    border-top: 4px solid var(--gold);
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: left;
+    margin: 2rem 0;
+}
+
+.results dt {
+    color: var(--navy);
+    font-weight: bold;
+}
+
+.results dd {
+    margin: 0.25rem 0 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #DDDDDD;
+}
+
+.confirmation .btn {
+    margin-top: 1rem;
+}
+
+/* Attributions page */
+
+.attributions {
+    max-width: 900px;
+    margin: auto;
+    padding: 3rem 1.5rem;
+}
+
+.attributions li {
+    margin-bottom: 0.75rem;
+}
+
+.attributions .btn {
+    margin-top: 1rem;
+}

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore enrollment options and request an introductory music class at CCA Música.">
+    <meta name="author" content="Sergio Aquino Naranjo">
+
+    <meta property="og:title" content="CCA Música | Contact and Enrollment">
+    <meta property="og:description" content="Take the first step toward developing your musical talents.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://saquinonaranjo-beep.github.io/wdd231/project/images/hero.webp">
+    <meta property="og:url" content="https://saquinonaranjo-beep.github.io/wdd231/project/contact.html">
+
+    <title>CCA Música | Contact and Enrollment</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/main.js" type="module"></script>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="brand">CCA Música</a>
+
+        <button id="menu-button"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navigation">☰</button>
+
+        <nav id="navigation">
+            <ul class="navigation">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Music Courses</a></li>
+                <li>
+                    <a href="contact.html" class="active"
+                       aria-current="page">Contact &amp; Enrollment</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="courses-intro">
+            <h1>Start Your Musical Journey</h1>
+            <p>Discover your musical potential and take
+                the first step toward learning music.</p>
+        </section>
+
+        <section class="contact-section">
+
+            <div class="contact-info">
+
+                <h2>Request a Free Introductory Class</h2>
+
+                <p>Explore your interests and identify the
+                    music program that best suits your goals.</p>
+
+                <h3>Our Music Programs</h3>
+
+                <ul>
+                    <li>Singing</li>
+                    <li>Guitar</li>
+                    <li>Bass Guitar</li>
+                    <li>Drums</li>
+                    <li>Violin</li>
+                </ul>
+
+                <h3>Develop Your Musical Talent</h3>
+
+                <p>Whether you are beginning your musical
+                    journey or improving your skills, music
+                    offers opportunities for creativity,
+                    confidence, and personal growth.</p>
+
+            </div>
+
+            <div class="form-container">
+
+                <h2>Enrollment Interest Form</h2>
+
+                <p>This is an educational demonstration.
+                    Information is not sent to the academy
+                    and no class is booked.</p>
+
+                <form method="get" action="thankyou.html">
+
+                    <label>
+                        Music Program
+                        <select name="program" required>
+                            <option value="">Select a program</option>
+                            <option value="Singing">Singing</option>
+                            <option value="Guitar">Guitar</option>
+                            <option value="Bass Guitar">Bass Guitar</option>
+                            <option value="Drums">Drums</option>
+                            <option value="Violin">Violin</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Experience Level
+                        <select name="level" required>
+                            <option value="">Select your level</option>
+                            <option value="Beginner">Beginner</option>
+                            <option value="Intermediate">Intermediate</option>
+                            <option value="Advanced">Advanced</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Preferred Day
+                        <select name="day" required>
+                            <option value="">Select a day</option>
+                            <option value="Monday">Monday</option>
+                            <option value="Tuesday">Tuesday</option>
+                            <option value="Wednesday">Wednesday</option>
+                            <option value="Thursday">Thursday</option>
+                            <option value="Friday">Friday</option>
+                            <option value="Saturday">Saturday</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Preferred Time
+                        <select name="time" required>
+                            <option value="">Select a time</option>
+                            <option value="Morning">Morning</option>
+                            <option value="Afternoon">Afternoon</option>
+                            <option value="Evening">Evening</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Learning Goal
+                        <select name="goal" required>
+                            <option value="">Select a goal</option>
+                            <option value="Learn a new skill">Learn a new skill</option>
+                            <option value="Improve technique">Improve technique</option>
+                            <option value="Perform confidently">Perform confidently</option>
+                            <option value="Explore music">Explore music</option>
+                        </select>
+                    </label>
+
+                    <button type="submit" class="btn">
+                        Submit Interest
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div>
+            <h2>CCA Música</h2>
+            <p>Develop your talent. Pursue your dreams.</p>
+        </div>
+
+        <div>
+            <p>&copy; <span id="currentyear"></span> CCA Música</p>
+            <p>Sergio Aquino Naranjo | WDD 231</p>
+            <p id="lastModified"></p>
+            <a href="attributions.html">Attributions</a>
+        </div>
+    </footer>
+
+</body>
+</html>
