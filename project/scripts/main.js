@@ -1,19 +1,24 @@
-// Responsive navigation
-
 const menuButton = document.querySelector("#menu-button");
 const navigation = document.querySelector(".navigation");
 
-menuButton.addEventListener("click", () => {
-    const isOpen = navigation.classList.toggle("open");
+if (menuButton && navigation) {
+    menuButton.addEventListener("click", () => {
+        const isOpen = navigation.classList.toggle("open");
 
-    menuButton.setAttribute("aria-expanded", isOpen);
-    menuButton.textContent = isOpen ? "✕" : "☰";
-});
+        menuButton.setAttribute("aria-expanded", isOpen);
 
-// Footer information
+        menuButton.textContent = isOpen ? "✕" : "☰";
+    });
+}
 
-document.querySelector("#currentyear").textContent =
-    new Date().getFullYear();
+const currentYear = document.querySelector("#currentyear");
+const lastModified = document.querySelector("#lastModified");
 
-document.querySelector("#lastModified").textContent =
-    `Last Modified: ${document.lastModified}`;
+if (currentYear) {
+    currentYear.textContent = new Date().getFullYear();
+}
+
+if (lastModified) {
+    lastModified.textContent =
+        `Last Modified: ${document.lastModified}`;
+}
